@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 450px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="datetime-local"],
+input[type="url"],
+input[type="search"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    width: 48%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"] {
+    background-color: #28a745;
+}
+
+input[type="reset"] {
+    background-color: #dc3545;
+    float: right;
+}
+
+input[type="submit"]:hover {
+    background-color: #218838;
+}
+
+input[type="reset"]:hover {
+    background-color: #c82333;
+}
+    </style>
+</head>
+<body>
+<h2>Registration Form</h2>
+
+<form>
+
+    Name:
+    <input type="text" name="name"><br><br>
+
+    Password:
+    <input type="password" name="password"><br><br>
+
+    Email:
+    <input type="email" name="email"><br><br>
+
+    Phone Number:
+    <input type="tel" name="phone"><br><br>
+
+    Age:
+    <input type="number" name="age"><br><br>
+
+    Date of Birth:
+    <input type="date" name="dob"><br><br>
+
+    Time:
+    <input type="time" name="time"><br><br>
+
+    Date and Time:
+    <input type="datetime-local" name="datetime"><br><br>
+
+    Website:
+    <input type="url" name="website"><br><br>
+
+    Search:
+    <input type="search" name="search"><br><br>
+
+    Favorite Color:
+    <input type="color" name="color"><br><br>
+
+    Upload Photo:
+    <input type="file" name="photo"><br><br>
+
+    Gender:
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <br><br>
+
+    Hobbies:
+    <input type="checkbox" name="hobby" value="Reading"> Reading
+    <input type="checkbox" name="hobby" value="Sports"> Sports
+    <input type="checkbox" name="hobby" value="Music"> Music
+    <br><br>
+
+    Satisfaction:
+    <input type="range" min="0" max="100"><br><br>
+
+    Hidden Field:
+    <input type="hidden" name="userid" value="101">
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>
